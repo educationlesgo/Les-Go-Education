@@ -1,0 +1,6 @@
+{
+  "name": "Les Go Education",
+  "description": "Sistem Informasi, Jurnal Tutor, LKPD, Rapor & Portal Siswa Les Go Education",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
